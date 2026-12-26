@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f6ef" />
+  <title>Goo Jitsu+ — Slime time!</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="Goo Jitsu home"><span class="brand-mark"><span></span></span><span>GOO JITSU<span class="brand-plus">+</span></span></a>
+      <div class="side-label">YOUR WORLD</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">▦</span> My goo crew</button>
+        <button class="nav-item" data-view="collection"><span class="nav-icon">◉</span> Goo-pedia <span class="nav-count" id="nav-count">0</span></button>
+        <button class="nav-item" data-view="arena"><span class="nav-icon">⚔</span> Battle arena</button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="side-tip"><span class="tip-spark">✦</span><b>Goo tip</b><p>Every goo has a hidden superpower. Take a closer look!</p></div>
+      <div class="sidebar-footer"><span class="online-dot"></span> Your goo world is saved</div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark"><span></span></span> GOO JITSU<span class="brand-plus">+</span></div>
+        <div class="breadcrumbs"><span>MY WORLD</span><span class="crumb-slash">/</span><b id="crumb-title">MY GOO CREW</b></div>
+        <div class="top-actions">
+          <div class="coin-pill"><span class="coin-icon">✦</span><b id="coin-count">0</b><span>goo coins</span></div>
+          <button class="account-switch" id="account-switch" aria-label="Switch account"><span class="account-avatar" id="account-avatar">M</span><span id="account-name">Milo</span><span class="chevron">⌄</span></button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR GOO HQ <span id="today-label"></span></div>
+            <h1 id="welcome-title">Hey, Milo! <span class="wave">✦</span></h1>
+            <p class="welcome-subtitle">Your crew is looking extra squishy today.</p>
+          </div>
+          <div class="action-buttons">
+            <button class="button button-coral" id="open-camera"><span class="button-emoji">📸</span> <span>+ Goo Jitsu</span></button>
+            <button class="button button-light" id="add-account"><span class="button-emoji person-emoji">＋</span><span>Person</span></button>
+            <button class="button button-light button-arena" id="go-arena" title="Enter the animal arena"><span class="button-emoji">🐾</span><span>＋ Animal</span></button>
+          </div>
+        </section>
+
+        <section class="hero-banner" aria-label="Featured Goo Jitsu">
+          <div class="hero-copy"><span class="hero-kicker"><span class="live-pip"></span> GOO NEWS</span><h2>THE ARENA<br>IS <em>OPEN!</em></h2><p>Pick your toughest goo and show them<br class="desktop-break"> who rules the squish.</p><button class="hero-cta" id="hero-battle">LET'S BATTLE <span>↗</span></button></div>
+          <div class="hero-art" aria-hidden="true"><div class="hero-splat splat-one"></div><div class="hero-splat splat-two"></div><div class="hero-star star-one">✦</div><div class="hero-star star-two">✳</div><div class="hero-goo hero-goo-back"><i class="goo-eye"></i><i class="goo-eye"></i><b class="goo-mouth"></b></div><div class="hero-goo hero-goo-front"><i class="goo-eye"></i><i class="goo-eye"></i><b class="goo-mouth"></b><span class="hero-headband"></span></div><span class="hero-impact">POW!</span></div>
+          <div class="banner-index">01 <span>/</span> 03</div>
+        </section>
+
+        <section class="stats-row" aria-label="Player stats">
+          <div class="stat-card stat-level"><div class="stat-icon level-icon">↗</div><div><span class="stat-label">PLAYER LEVEL</span><b id="level-value">LEVEL 1</b></div><div class="stat-progress"><div id="level-progress"></div></div></div>
+          <div class="stat-card"><div class="stat-icon capture-icon">📸</div><div><span class="stat-label">GOOS DISCOVERED</span><b id="discovered-value">0 <small>/ 12</small></b></div><span class="stat-arrow">↗</span></div>
+          <div class="stat-card"><div class="stat-icon win-icon">🏆</div><div><span class="stat-label">ARENA WINS</span><b id="wins-value">0</b></div><span class="stat-arrow">↗</span></div>
+        </section>
+
+        <section class="crew-section" id="crew-section">
+          <div class="section-heading"><div><div class="section-overline">THE SQUISH SQUAD</div><h2>Your Goo Crew <span class="heading-count" id="crew-count">0</span></h2></div><button class="text-button" id="see-all">SEE GOO-PEDIA <span>↗</span></button></div>
+          <div class="goo-grid" id="goo-grid"></div>
+        </section>
+
+        <section class="bottom-row">
+          <div class="challenge-card"><div class="challenge-top"><div><span class="section-overline">DAILY CHALLENGE</span><h3>Camera, action!</h3></div><div class="challenge-badge">🎯</div></div><p>Snap a picture of a new goo and add them to your crew.</p><div class="challenge-progress"><span id="challenge-text">0 / 1 goo discovered</span><div class="challenge-track"><span id="challenge-fill"></span></div></div><button id="challenge-capture" class="challenge-link">START SNAPPING <span>→</span></button></div>
+          <div class="leader-card"><div class="leader-heading"><div><span class="section-overline">ARENA SPOTLIGHT</span><h3>Today's top goos</h3></div><span class="leader-live"><i></i> LIVE</span></div><div class="leader-list"><div class="leader-row"><span class="rank rank-gold">01</span><span class="leader-face leader-face-purple">👾</span><span class="leader-name">Zappy Zap</span><span class="leader-wins">12 wins</span></div><div class="leader-row"><span class="rank">02</span><span class="leader-face leader-face-orange">🐯</span><span class="leader-name">Tiger Taffy</span><span class="leader-wins">9 wins</span></div><div class="leader-row"><span class="rank">03</span><span class="leader-face leader-face-blue">🦈</span><span class="leader-name">Sharky Shake</span><span class="leader-wins">7 wins</span></div></div></div>
+        </section>
+        <footer class="page-footer"><span>GOO JITSU+ <b>·</b> MADE FOR MAXIMUM SQUISH</span><span>PLAY NICE. FIGHT GOOFY. <span class="footer-heart">♥</span></span></footer>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"></section></div>
+  <input type="file" id="photo-input" accept="image/*" capture="environment" hidden />
+  <script src="game.js"></script>
+</body>
+</html>
