@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#8bdcff">
+  <title>Web-Slingers: Super City Swing!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Web-Slingers game">
+    <canvas id="game" aria-label="Cartoon web-swinging game"></canvas>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><b>SUPER CITY SWING!</b><small>WEB-SLINGER ADVENTURE</small></div></div>
+      <div class="mission"><span class="mission-icon">🕸️</span><span><b>Friendly neighborhood mission</b><small id="missionText">Catch the silly troublemakers!</small></span></div>
+      <button class="sound-button" id="soundBtn" aria-label="Toggle sound">🔊</button>
+    </header>
+    <section class="hud">
+      <div class="hud-card progress-card"><div class="hud-label"><span>SUPER HERO</span><span id="scoreText">0 / 3</span></div><div class="progress-track"><i id="progressFill"></i></div><div class="tiny-note">Wrap up all 3 goofballs!</div></div>
+      <div class="hud-card web-card"><span class="web-icon">🕸</span><span><b>WEB POWER</b><small>Ready to splat!</small></span></div>
+    </section>
+    <div class="toast" id="toast" aria-live="polite">Wheee! Let's swing!</div>
+    <div class="start-card" id="startCard">
+      <div class="sparkle s1">✦</div><div class="sparkle s2">✦</div>
+      <div class="hero-badge">🕷️</div>
+      <p class="eyebrow">A SUPER SILLY CITY ADVENTURE</p>
+      <h1>Ready to<br><span>web-swing?</span></h1>
+      <p class="intro">Zip between rooftops, then web up the goofy villains. <b>No falling, just bouncing!</b></p>
+      <button class="play-button" id="playBtn">LET'S GO! <span>➜</span></button>
+      <div class="start-hint">Grown-up tip: use the buttons or keyboard</div>
+    </div>
+    <div class="win-card hidden" id="winCard">
+      <div class="win-star">★</div><p class="eyebrow">MISSION COMPLETE!</p><h2>City saved!<br><span>You're amazing!</span></h2>
+      <p>The villains are all wrapped up and ready to be nice.</p><div class="win-reward">🏆 &nbsp; SUPER WEB HERO &nbsp; 🏆</div>
+      <button class="play-button" id="againBtn">PLAY AGAIN <span>↻</span></button>
+    </div>
+    <div class="controls-hint"><span>← →</span> MOVE <i>•</i> <span>HOLD SPACE</span> SWING <i>•</i> <span>Z</span> WEB!</div>
+    <div class="touch-controls" aria-label="Touch controls">
+      <div class="move-pad"><button id="leftBtn" aria-label="Move left">◀</button><button id="rightBtn" aria-label="Move right">▶</button></div>
+      <button class="action-btn swing-btn" id="swingBtn"><span>🕸</span><small>SWING</small></button>
+      <button class="action-btn web-btn" id="webBtn"><span>💥</span><small>WEB!</small></button>
+    </div>
+    <div class="corner-label">SAFE CITY • NO FALL DAMAGE</div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
