@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#73d7ff">
+  <title>Web-Slingers: City Helpers!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Web-Slingers City Helpers game">
+    <canvas id="game" aria-label="Game canvas"></canvas>
+    <header class="hud" id="hud" aria-live="polite">
+      <div class="brand"><span class="brand-mark">✦</span><span>WEB-SLINGERS <small>CITY HELPERS!</small></span></div>
+      <div class="mission"><span class="mission-icon">🕸️</span><span id="missionText">Catch the baddies!</span></div>
+      <div class="progress"><span class="progress-label">VILLAINS</span><span id="villainCount">0 / 3</span><span class="villain-dots" id="villainDots"><i></i><i></i><i></i></span></div>
+      <div class="hearts" id="hearts" aria-label="3 hearts">💛 💛 💛</div>
+      <button class="sound-btn" id="soundBtn" aria-label="Toggle sound">🔊</button>
+    </header>
+    <div class="hint" id="hint">Move <b>← →</b> &nbsp; Swing <b>SPACE</b> &nbsp; Web <b>X</b></div>
+    <div class="toast" id="toast" role="status"></div>
+    <div class="overlay" id="startOverlay">
+      <div class="title-burst">🕸️</div>
+      <div class="card">
+        <p class="eyebrow">A SUPER-FRIENDLY CITY ADVENTURE</p>
+        <h1>Web-Slingers<br><span>City Helpers!</span></h1>
+        <p class="intro">Swing through the sunny city and help everyone by gently web-wrapping three silly baddies!</p>
+        <div class="villain-chips"><span>🎃 Green Goblin</span><span>🦏 Rhino</span><span>⚡ Electro</span></div>
+        <div class="how-to"><div><b>MOVE</b><span>← → or A / D</span></div><div><b>SWING</b><span>Hold SPACE</span></div><div><b>WEB TAG</b><span>Press X or tap WEB</span></div></div>
+        <button class="play-btn" id="playBtn">LET'S SWING! <span>➜</span></button>
+        <p class="gentle-note">No scary stuff — just bouncy bumps and friendly web hugs. 💙</p>
+      </div>
+      <div class="swing-star star-a">✦</div><div class="swing-star star-b">✧</div>
+    </div>
+    <div class="overlay hidden" id="endOverlay">
+      <div class="title-burst" id="endEmoji">🏆</div>
+      <div class="card end-card">
+        <p class="eyebrow" id="endEyebrow">MISSION COMPLETE!</p>
+        <h1 id="endTitle">Amazing job,<br><span>Web-Slinger!</span></h1>
+        <p class="intro" id="endText">The city is safe and smiling, thanks to you!</p>
+        <div class="end-stars">⭐ ⭐ ⭐</div>
+        <button class="play-btn" id="againBtn">PLAY AGAIN <span>↻</span></button>
+      </div>
+    </div>
+    <nav class="touch-controls" aria-label="Touch controls">
+      <div class="move-pad"><button data-control="left" aria-label="Move left">◀</button><button data-control="right" aria-label="Move right">▶</button></div>
+      <div class="action-pad"><button data-control="swing" class="swing-control" aria-label="Swing">🕸️<small>SWING</small></button><button data-control="web" class="web-control" aria-label="Shoot web">WEB!<small>TAG</small></button></div>
+    </nav>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
